@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LinearLayout</string>
+    <string name="email_hint">E-mail</string>
+    <string name="senha_hint">Senha</string>
+    <string name="btn_login">Login</string> [cite: 10]
+    <string name="btn_cadastro">Cadastro</string> [cite: 11]
+
+    <string name="titulo_app">Seguros Paulo</string> [cite: 14]
+    <string name="secao_servicos">Serviços</string> [cite: 16]
+    <string name="btn_automoveis">Automóveis</string> [cite: 17]
+    <string name="btn_imoveis">Imóveis</string> [cite: 18]
+    <string name="secao_novidades">Novidades</string> [cite: 19]
+    <string name="texto_desconto">Descondos de 5% ao assinar esse mês!</string> [cite: 20]
+    <string name="secao_ajuda">Precisa de ajuda?</string> [cite: 21]
+    <string name="btn_contato">Entre em contato</string> [cite: 22]
+</resources>
